@@ -63,7 +63,7 @@ git commit -m "Text" --signoff
 - Pair Programming
 <pre><code>
 git commit -a -m "Text
-> Co-authored-by: firstname lastname <email>
-> Co-authored-by: firstname lastname <email>
+> Co-authored-by: firstname lastname \<email\>
+> Co-authored-by: firstname lastname \<email\>
 "
 </code></pre>
