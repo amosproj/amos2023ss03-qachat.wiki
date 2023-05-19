@@ -1,7 +1,5 @@
 
 
-# LLM Using a Search API
-
 **Author:** Felix Nützel  
 **Date:** April 2023
 
