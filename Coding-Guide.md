@@ -1,4 +1,3 @@
-# Coding Guide
 **Author:** Amela Pucic
 **Date:** May 2023
 
