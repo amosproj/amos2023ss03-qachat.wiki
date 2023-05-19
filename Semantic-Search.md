@@ -1,4 +1,4 @@
-# LLM Using Semantic Search
+
 
 **Author:** Amela Pucic
 **Date:** April 2023
