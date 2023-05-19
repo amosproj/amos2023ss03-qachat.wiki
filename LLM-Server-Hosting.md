@@ -1,4 +1,3 @@
-# Research on LLM Server Hosting
 **Author:** Hafidz Arifin  
 **Date:** May 2023
 
