@@ -58,3 +58,7 @@ Moreover we researched about diffrent ways to host the LLM
 - [LLM Server Hosting](https://github.com/amosproj/amos2023ss03-qachat/wiki/LLM-Server-Hosting)
 
 And decided that Cloud Hosting would be the best way for us.
+
+## Slackbot
+- [Slackbot Deployment](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slackbot-Deployment)
+- [Slackbot Requierements](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Requierements)
