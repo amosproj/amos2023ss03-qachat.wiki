@@ -61,9 +61,11 @@ git config --local user.email "email"
 git commit -m "Text" --signoff
 </code></pre>
 - Pair Programming
+Ther must be an empty line between the commit text and the Co-authored-by. Also be carefull with the empty space between the name and the email at the authors.
 <pre><code>
 git commit -a -m "Text
-> Co-authored-by: firstname lastname \<email\>
-> Co-authored-by: firstname lastname \<email\>
+
+> Co-authored-by: firstname lastname &lt;email&gt;
+> Co-authored-by: firstname lastname &lt;email&gt;
 "
 </code></pre>
