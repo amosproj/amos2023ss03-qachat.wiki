@@ -45,11 +45,3 @@
 3. Furthermore a branch is only then merged into main, when it is tested and will not break the project.
 
 4. If checks are implemented, check if they run sucessfully
-
-*Coding Guidelines*
-
-1. Name variables and class names with a fitting and meaningfull name.
-
-2. Use CamelCase-Naming for names with multiple parts.
-
-3. ...
