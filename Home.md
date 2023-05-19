@@ -47,6 +47,14 @@
 4. If checks are implemented, check if they run sucessfully
 
 ## LLM-Research
+We have researched the following concepts:
 - [Index Search](https://github.com/amosproj/amos2023ss03-qachat/wiki/Index-Search)
 - [Semantic Search](https://github.com/amosproj/amos2023ss03-qachat/wiki/Semantic-Search)
 - [Finetune](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune)
+
+And decided that Semantic Search would be best applied to our application.
+
+Moreover we researched about diffrent ways to host the LLM
+- [LLM Server Hosting](https://github.com/amosproj/amos2023ss03-qachat/wiki/LLM-Server-Hosting)
+
+And decided that Cloud Hosting would be the best way for us.
