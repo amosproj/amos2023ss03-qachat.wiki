@@ -1,7 +1,5 @@
-# QAChat in Cooperation with QAWARE (AMOS SS 2023)
-
 <p align="center">
-  <img src="./QAChat/assets/QAware.png" alt="" width="250"/>
+  <img src="https://github.com/amosproj/amos2023ss03-qachat/blob/main/QAChat/assets/QAware.png" alt="" width="250"/>
 </p>
 
 ## Quicklinks
