@@ -2,8 +2,6 @@ Author: Emanuel Erben
 Date: 09.05.2023
 Version:0.1
 
-# SlackBot Deployment
-
 There are many different ways to deploy a SlackBot. The purpose of this document is to inform the reader of the different ways to deploy your own SlackBot and make a informed decision on the way, the SlackBot should be deployed in this project.
 
 There is also a list of Hosting providers listed on the [Slack Developer page](https://api.slack.com/docs/hosting)
