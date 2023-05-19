@@ -12,6 +12,7 @@
 - [Development-Rules](#Development-Rules)
 - [LLM-Research](/Documentation/LLM-Research/LLM-Research.md)
 - [Slackbot](/QAChat/SlackBot/README.md)
+- [[Coding Guide]]
 
 ## About
 *QAChat* evaluates newly developed LLMs to create a chatbot that provides users with accurate, reliable and context-specific answers to their questions - with a focus on accessibility and ease of use. The best suited network is trained on provided data that is collected from existing communication and documentation sources. The model is made available to users through a Slackbot integration, where questions can be asked and answers are provided.
