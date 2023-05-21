@@ -62,3 +62,9 @@ And decided that Cloud Hosting would be the best way for us.
 ## Slackbot
 - [Slackbot Deployment](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slackbot-Deployment)
 - [Slackbot Requierements](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Requierements)
+
+## Pages die noch ihr Zuhause suchen 
+- [Technology Stack](https://github.com/amosproj/amos2023ss03-qachat/wiki/Technology-Stack)
+- [Textual Explanations](https://github.com/amosproj/amos2023ss03-qachat/wiki/Textual-Explanations)
+- [Communication Protocols](https://github.com/amosproj/amos2023ss03-qachat/wiki/Communication-Protocols)
+
