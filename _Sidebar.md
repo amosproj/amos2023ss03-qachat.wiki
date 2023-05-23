@@ -7,8 +7,15 @@
   - ## [Slack Bot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Setup)
   - ## [Slack Bot Requirements](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Requirements)
   - ## [Slack Bot Deployment](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Deployment)
+
 </details>
 
+<details open>
+  <summary><h2>Supabase</h2></summary>
+  
+  - ## [Supabase Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Supabase-Setup)
+
+</details>
 
 
 <details>
