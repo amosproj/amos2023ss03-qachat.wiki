@@ -6,6 +6,15 @@
 </p>
 
 ## Team
+Scrum Master: @vukica1
+
+Product Owner: @SaraElBrak, @tkonheiser
+
+Developer: @Felix-012, @emuguy1, @Kadi-7, @jtshark, @zenzeii, @amela16
+
+ 
+
+
 
 
 ## About
