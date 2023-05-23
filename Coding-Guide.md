@@ -3,9 +3,7 @@
 
 ## Take look into the [PEP 8- Syle Guide for Python](https://peps.python.org/pep-0008/)
 ## Code Layout
-- use auto formatting from PyCharm default setting
-- Maximum Line Length are 79 characters
-- Lines should break before a Binary Operator
+- use default formatter on PyCharm
 
 
 ## Naming Conventions 🐍
