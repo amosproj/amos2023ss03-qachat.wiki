@@ -1,22 +1,20 @@
 # [QAChat](https://github.com/amosproj/amos2023ss03-qachat/wiki/Home)
 ### [Coding Guide](https://github.com/amosproj/amos2023ss03-qachat/wiki/Coding-Guide)
-
+***
 <details open>
+
   <summary><h2>Setup</h2></summary>
 
-***
-
-  
   - [Supabase Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Supabase-Setup)
   - [Slack Bot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Setup)
   - [QABot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/QABot-Setup-Guide)
 
 </details>
 
-<details open>
-  <summary><h1>Research</h1></summary>
-
 ***
+<details open>
+
+  <summary><h1>Research</h1></summary>
 
   <details open>
   <summary><h2>LLM concepts</h2></summary>
@@ -49,10 +47,10 @@
   
 </details>
 
-<details open>
-  <summary><h2>Architecture</h2></summary>
-
 ***
+<details open>
+
+  <summary><h2>Architecture</h2></summary>
 
 
   </details>
