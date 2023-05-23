@@ -3,6 +3,9 @@
 
 <details open>
   <summary><h2>Setup</h2></summary>
+
+***
+
   
   - [Supabase Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Supabase-Setup)
   - [Slack Bot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Setup)
@@ -12,6 +15,9 @@
 
 <details open>
   <summary><h1>Research</h1></summary>
+
+***
+
   <details open>
   <summary><h2>LLM concepts</h2></summary>
   
@@ -45,6 +51,9 @@
 
 <details open>
   <summary><h2>Architecture</h2></summary>
+
+***
+
 
   </details>
 
