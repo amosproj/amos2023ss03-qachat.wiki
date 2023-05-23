@@ -6,11 +6,11 @@
 </p>
 
 ## Team
-Scrum Master: @vukica1
+Scrum Master: [@vukica1](https://github.com/vukica1)
 
-Product Owner: @SaraElBrak, @tkonheiser
+Product Owner: [@SaraElBrak](https://github.com/SaraElBrak), [@tkonheiser](https://github.com/tkonheiser)
 
-Developer: @Felix-012, [@emuguy1](https://github.com/emuguy1), [@Kadi-7](https://github.com/Kadi-7), [@jtshark](https://github.com/jtshark), @zenzeii, @amela16
+Developer: [@Felix-012](https://github.com/Felix-012), [@emuguy1](https://github.com/emuguy1), [@Kadi-7](https://github.com/Kadi-7), [@jtshark](https://github.com/jtshark), [@zenzeii](https://github.com/zenzeii), [@amela16](https://github.com/amela16)
 
  
 
