@@ -1,5 +1,3 @@
-# QABot - Setup Guide
-
 Author: Hafidz Arifin Date: 17.05.23
 Author: Jesse Palarus Date: 17.05.23
 
