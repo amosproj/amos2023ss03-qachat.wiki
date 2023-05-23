@@ -29,8 +29,6 @@ Developer: [@Felix-012](https://github.com/Felix-012), [@emuguy1](https://github
 ## Documentation
 - For the Team Google Sheet go to: [Google Sheet](https://docs.google.com/spreadsheets/d/1YPjbiAhNvHcSZrW76hD67fqGCg3-shARfk5d4C8jOtA)
 
-- For other Documentation go to: [Documentation Folder](/Documentation/README.md)
-
 ## Development-Rules
 
 *Branch Rules & Integration*
