@@ -10,7 +10,7 @@ Scrum Master: @vukica1
 
 Product Owner: @SaraElBrak, @tkonheiser
 
-Developer: @Felix-012, @emuguy1, @Kadi-7, @jtshark, @zenzeii, @amela16
+Developer: @Felix-012, [@emuguy1](https://github.com/emuguy1), [@Kadi-7](https://github.com/Kadi-7), [@jtshark](https://github.com/jtshark), @zenzeii, @amela16
 
  
 
