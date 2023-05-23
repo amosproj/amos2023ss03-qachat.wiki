@@ -1,0 +1,1 @@
+![](https://github.com/amosproj/amos2023ss03-qachat/blob/feature/66_move_documentation_to_wiki/Assets/runtime_component.jpg)
