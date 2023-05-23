@@ -32,6 +32,15 @@
 
   - [Slack Bot Requirements](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Requierements)
   </details>
-  
 
+<details open>
+  <summary><h2>Tests</h2></summary>
+  
+  - [Embedding](https://github.com/amosproj/amos2023ss03-qachat/wiki/Embedding-Test)
+  - [LLM](https://github.com/amosproj/amos2023ss03-qachat/wiki/LLM-Test)
+  - [Translation](https://github.com/amosproj/amos2023ss03-qachat/wiki/Translation-Test)
 </details>
+  
+</details>
+
+
