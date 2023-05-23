@@ -52,3 +52,35 @@ When you have done this, head to your Slack Workspace and click on 'Apps hinzufÃ
 There either search or select the created app from the list. After this, your bot should appear in the left list under Apps and you should now be able to send messages to the bot.
 
 # SlackBot Configuration in Code
+For the slackbot to work to work you need the webclient, the sockethandler and the bolt application.
+They are imported as follows: 
+```python
+from slack_sdk import WebClient
+from slack_bolt.adapter.socket_mode import SocketModeHandler
+from slack_bolt import App
+```
+They need to be initialized with their respective tokens:
+```python
+self.app = App(token=SLACK_TOKEN)
+self.client = client or WebClient(token=SLACK_TOKEN)
+self.handler = SocketModeHandler(self.app, SLACK_APP_TOKEN)
+```
+
+The SLACK_TOKEN can be found in the Settings > Install App tab and is called "Bot User OAuth Token".
+Meanwhile, the SLACK_APP_TOKEN can be found in the Settings > Basic Information tab after scrolling a bit down. In our case, it is called "qa-token".
+
+Events such as actions commands or messages are handled by our initialized handler object / our Bolt app. For example, if we want to add a listener for specific message, we can use the provided message function:
+```python
+self.handler.app.message(re.compile('.*'))(self.process_question)
+```
+Here message is passed a regex to accept any string, and returns an object that consumes the function it should invoke when it reads the specified string. In our case, process_question will be called anytime a message is posted.
+
+Functions that we pass to our application can accept special parameters such as the say function which can be used by our bot to post messages or the body parameter which is a dict containing relevant information on the topic. Here is an example where we retrieve the user_id of the message poster and answer with the content of the message:
+```python
+ def process_question(self, body, say):
+        text = body['event']['text']
+        user_id = body['event']['user']
+        say(text)
+```
+
+For a full list of events the slack bot can handle please refer to its [documentation](https://slack.dev/bolt-python/concepts). 
