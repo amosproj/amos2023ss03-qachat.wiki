@@ -2,9 +2,9 @@
 * # [Coding Guide](https://github.com/amosproj/amos2023ss03-qachat/wiki/Coding-Guide)
 <details>
   <summary><h1>Slack Bot</h1></summary>
-  * ## [[Slack Bot Setup]]
-  * ## [[Slack Bot Requierements]]
-  * ## [[Slack Bot Deployment]]
+  <h2><a href="https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Setup">Slack Bot Setup</a></h2>
+  <h2><a href="https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Requirements">Slack Bot Requirements</a></h2>
+  <h2><a href="https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Deployment">Slack Bot Deployment</a></h2>
 </details>
 <details>
   <summary> <h2><a href="https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune">Finetune</a></h2> </summary>
