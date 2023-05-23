@@ -4,7 +4,7 @@
   * ## [[Slack Bot Setup]]
   * ## [[Slack Bot Requierements]]
   * ## [[Slack Bot Deployment]]
-* # [Finetune](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune)
+* ## [Finetune](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune)
   * ### [Description](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#description)
   * ### [Advantages](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#advantages)
   * ### [Disadvantages](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#disadvantages)
