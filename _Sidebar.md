@@ -11,7 +11,7 @@
 </details>
 
 <details open>
-  <summary><h2>Research</h2></summary>
+  <summary><h1>Research</h1></summary>
   <details open>
   <summary><h2>LLM concepts</h2></summary>
   
