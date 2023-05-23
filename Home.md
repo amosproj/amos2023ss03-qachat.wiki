@@ -44,9 +44,3 @@ Developer: [@Felix-012](https://github.com/Felix-012), [@emuguy1](https://github
 3. Furthermore a branch is only then merged into main, when it is tested and will not break the project.
 
 4. If checks are implemented, check if they run sucessfully
-
-## Pages die noch ihr Zuhause suchen 
-- [Technology Stack](https://github.com/amosproj/amos2023ss03-qachat/wiki/Technology-Stack)
-- [Textual Explanations](https://github.com/amosproj/amos2023ss03-qachat/wiki/Textual-Explanations)
-- [Communication Protocols](https://github.com/amosproj/amos2023ss03-qachat/wiki/Communication-Protocols)
-
