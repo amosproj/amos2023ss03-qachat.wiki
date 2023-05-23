@@ -1,4 +1,4 @@
-**Author:** Amela Pucic
+**Author:** Amela Pucic, Emanuel Erben
 **Date:** May 2023
 
 ## Take look into the [PEP 8- Syle Guide for Python](https://peps.python.org/pep-0008/)
@@ -67,3 +67,19 @@ git commit -a -m "Text
 > Co-authored-by: firstname lastname &lt;email&gt;
 "
 </code></pre>
+
+## Development-Rules
+
+*Branch Rules & Integration*
+
+1. When developing a new Feature / Working on an Issue with fragments that get uploaded, create a new brnach from the main branch with follwing naming shema: **category/IssueNumber_Feature_name**
+
+- category is one of the following: fix / feature / refactoring / doc 
+- IssueNumber: The number the issue has in the github project board, to better track branches to issues
+-  Feature_name: the last part of the branch name is the feature name. This should give a short understandable summary of the feature/issue
+
+2. Before integrating the code into the main-branch, a Pull-Request must be created, that at least one other developer reviews with a an "Approve"-Review and no outstanding requested changes.
+
+3. Furthermore a branch is only then merged into main, when it is tested and will not break the project.
+
+4. If checks are implemented, check if they run sucessfully
