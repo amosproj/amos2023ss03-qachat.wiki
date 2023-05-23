@@ -1,5 +1,5 @@
 # [QAChat](https://github.com/amosproj/amos2023ss03-qachat/wiki/Home)
-### [Coding Guide](https://github.com/amosproj/amos2023ss03-qachat/wiki/Coding-Guide)🗒️
+### [Coding Guide](https://github.com/amosproj/amos2023ss03-qachat/wiki/Coding-Guide)🤓
 ***
 <details open>
 
