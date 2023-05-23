@@ -1,8 +1,8 @@
-* # [QAChat](https://github.com/amosproj/amos2023ss03-qachat/wiki/Home)
-* # [Coding Guide](https://github.com/amosproj/amos2023ss03-qachat/wiki/Coding-Guide)
+# [QAChat](https://github.com/amosproj/amos2023ss03-qachat/wiki/Home)
+## [Coding Guide](https://github.com/amosproj/amos2023ss03-qachat/wiki/Coding-Guide)
 
 <details open>
-  <summary><h1>Slack Bot</h1></summary>
+  <summary><h2>Slack Bot</h2></summary>
   
   - ## [Slack Bot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Setup)
   - ## [Slack Bot Requirements](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Requirements)
