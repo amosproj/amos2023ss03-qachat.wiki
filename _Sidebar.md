@@ -1,10 +1,13 @@
 * # [QAChat](https://github.com/amosproj/amos2023ss03-qachat/wiki/Home)
 * # [Coding Guide](https://github.com/amosproj/amos2023ss03-qachat/wiki/Coding-Guide)
-* # Slack Bot
+<details>
+  <summary><h1>Slack Bot</h1></summary>
   * ## [[Slack Bot Setup]]
   * ## [[Slack Bot Requierements]]
   * ## [[Slack Bot Deployment]]
-* ## [Finetune](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune)
+</details>
+<details>
+  <summary> <h2><a href="https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune">Finetune</a></h2> </summary>
   * ### [Description](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#description)
   * ### [Advantages](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#advantages)
   * ### [Disadvantages](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#disadvantages)
@@ -14,3 +17,4 @@
   * ### [Effort](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#effort)
   * ### [Comments](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#comments)
   * ### [links / sources](https://github.com/amosproj/amos2023ss03-qachat/wiki/Finetune#links--sources)
+</details>
