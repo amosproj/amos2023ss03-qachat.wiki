@@ -28,19 +28,3 @@ Developer: [@Felix-012](https://github.com/Felix-012), [@emuguy1](https://github
 
 ## Documentation
 - For the Team Google Sheet go to: [Google Sheet](https://docs.google.com/spreadsheets/d/1YPjbiAhNvHcSZrW76hD67fqGCg3-shARfk5d4C8jOtA)
-
-## Development-Rules
-
-*Branch Rules & Integration*
-
-1. When developing a new Feature / Working on an Issue with fragments that get uploaded, create a new brnach from the main branch with follwing naming shema: **category/IssueNumber_Feature_name**
-
-- category is one of the following: fix / feature / refactoring / doc 
-- IssueNumber: The number the issue has in the github project board, to better track branches to issues
--  Feature_name: the last part of the branch name is the feature name. This should give a short understandable summary of the feature/issue
-
-2. Before integrating the code into the main-branch, a Pull-Request must be created, that at least one other developer reviews with a an "Approve"-Review and no outstanding requested changes.
-
-3. Furthermore a branch is only then merged into main, when it is tested and will not break the project.
-
-4. If checks are implemented, check if they run sucessfully
