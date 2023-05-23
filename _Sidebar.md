@@ -52,6 +52,11 @@
 
   <summary><h2>Architecture</h2></summary>
 
+  - [Runtime-Component-Diagram](https://github.com/amosproj/amos2023ss03-qachat/wiki/Runtime-Component-Diagram)
+  - [Technology Stack](https://github.com/amosproj/amos2023ss03-qachat/wiki/Technology-Stack)
+  - [Textual Explanations](https://github.com/amosproj/amos2023ss03-qachat/wiki/Textual-Explanations)
+  - [Communication Protocols](https://github.com/amosproj/amos2023ss03-qachat/wiki/Communication-Protocols)
+
 
   </details>
 
