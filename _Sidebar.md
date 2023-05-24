@@ -51,7 +51,7 @@
 ***
 <details open>
 
-  <summary><h2>Architecture</h2></summary>
+  <summary><h2>Architecture/Design Documentation</h2></summary>
 
   - [Runtime-Component-Diagram](https://github.com/amosproj/amos2023ss03-qachat/wiki/Runtime-Component-Diagram)
   - [Code Components Diagram](https://github.com/amosproj/amos2023ss03-qachat/wiki/Code-Components-Diagram)
