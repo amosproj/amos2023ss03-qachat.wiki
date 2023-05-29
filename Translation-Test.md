@@ -26,7 +26,7 @@ Minimum: 0.183621
 Average: 0.3653383324022346
 Median: 0.33430950000000004
 ````
-Response time is pretty self-explanatory. For this the time was measured till the translation was finished.
+Response time is pretty self-explanatory. For this, the time was measured till the translation was finished. We always stayed below one second for the translation and had on average only 0.3 seconds of translation time. For our project, this is acceptable, as we will take much more time when using the LLM-Models.
 
 # Bleu-Score
 ````
