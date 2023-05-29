@@ -9,6 +9,7 @@
   - [Slack Bot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Setup)
   - [QABot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/QABot-Setup-Guide)
   - [Deployment Video](https://github.com/amosproj/amos2023ss03-qachat/blob/094cc371c1d2c48734669185967849df61288fb2/Deliverables/sprint-05/build-process-video.mp4)
+   - [Deployment Documentation](https://github.com/amosproj/amos2023ss03-qachat/wiki/Deployment-Documentation)
 
 </details>
 
