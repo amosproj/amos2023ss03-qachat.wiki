@@ -5,7 +5,7 @@ For a user to use the SlackBot service there is no installation or login require
 2. On the left hand side of the User Interface is a menu. There select the Option 'Apps hinzufügen'/'Add application' (Abb.1 - 1)
 ![image](https://github.com/amosproj/amos2023ss03-qachat/assets/29579705/b349e897-9628-4d34-9f1f-79e5d0db1d81)</br>
 Abb.1 - Slack User Interface</br>
-3. Select the QAChat (Abb.1 - 2) Application by clicking on it. This will add the Bot to your Slack-Space. Now you will see the description of the Bot.
+3. Select the QAChat (Abb.1 - 2) Application by clicking on it. This will add the Bot to your Slack-Space. Now you will see the description of the Bot. If you cant see the Bot on the Front Page, type QAChat into the Searchbar.
 4. Click on 'Nachrichten'/'Messages' above the QAChat Logo.
 5. Now start your conversation with the bot. More on what you can do with the bot, see the next section.
 
