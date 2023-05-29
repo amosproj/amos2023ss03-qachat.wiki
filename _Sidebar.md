@@ -64,6 +64,6 @@
 
 ***
 
- - [User Documentation](https://github.com/amosproj/amos2023ss03-qachat/wiki/User-Documentation)
+ ## [User Documentation](https://github.com/amosproj/amos2023ss03-qachat/wiki/User-Documentation)
 
 
