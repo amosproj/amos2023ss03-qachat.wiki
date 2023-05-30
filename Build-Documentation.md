@@ -28,11 +28,15 @@ Unix:
 ```` bash
 python -m venv venv
 ````
-
+***
 After this activate it with:
-
+Windows:
 ```` bash
 .\venv\Scripts\activate
+````
+Unix:
+```` bash
+./venv/Scripts/activate
 ````
 
 Now you activated the environment and need to download the required dependencies:
