@@ -12,11 +12,11 @@ git clone https://github.com/amosproj/amos2023ss03-qachat
 
 Go to the cloned repository and there set the Python-Path. This will look something like:
 
-Windows:
+**Windows:**
 ```` bash
 $env:PYTHONPATH += "PATH_TO_THE_REPOSITORY"
 ````
-Unix:
+**Unix:**
 ```` bash
 export PYTHONPATH=$PYTHONPATH:PATH_TO_THE_REPOSITORY
 ````
@@ -26,33 +26,33 @@ export PYTHONPATH=$PYTHONPATH:PATH_TO_THE_REPOSITORY
 
 First create the Virtual Python Enviroment:
 
-Windows:
+**Windows:**
 ```` bash
 python.exe -m venv venv
 ````
-Unix:
+**Unix:**
 ```` bash
 python -m venv venv
 ````
 ***
 After this activate it with:
 
-Windows:
+**Windows:**
 ```` bash
 .\venv\Scripts\activate
 ````
-Unix:
+**Unix:**
 ```` bash
 ./venv/bin/activate
 ````
 ***
 Now you activated the environment and need to download the required dependencies:
 
-Windows:
+**Windows:**
 ```` bash
 pip install -r .\requirements.txt
 ````
-Unix:
+**Unix:**
 ```` bash
 pip install -r ./requirements.txt
 ````
@@ -66,11 +66,11 @@ The exception is the Tessdata "token", which is simply the path to your tessdata
 
 For starting the implemented test first switch to the 'Testing' folder. Now you can run:
 
-Windows:
+**Windows:**
 ```` bash
 pytest -s .\qa_agent_unit_test.py
 ```` 
-Unix:
+**Unix:**
 ```` bash
 pytest -s ./qa_agent_unit_test.py
 ```` 
@@ -79,11 +79,11 @@ pytest -s ./qa_agent_unit_test.py
 This will be automated in the end and after the initial setup, won't be necessary. For completeness of this guide, this still should be mentioned.
 First Change into the 'QAChat\DataProcessing' folder and there run the main.py file by entering following into your terminal:
 
-Windows:
+**Windows:**
 ```` bash
 python.exe .\main.py
 ````
-Unix:
+**Unix:**
 ```` bash
 python ./main.py
 ````
@@ -98,11 +98,11 @@ To start the Slack Bot change to the 'QA_Chat\Slack_Bot' folder.
 
 Then run:
 
-Windows:
+**Windows:**
 ```` bash
 python.exe .\qa_agent.py
 ````
-Unix:
+**Unix:**
 ```` bash
 python ./qa_agent.py
 ````
