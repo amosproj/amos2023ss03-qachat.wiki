@@ -30,6 +30,7 @@ python -m venv venv
 ````
 ***
 After this activate it with:
+
 Windows:
 ```` bash
 .\venv\Scripts\activate
@@ -40,6 +41,7 @@ Unix:
 ````
 ***
 Now you activated the environment and need to download the required dependencies:
+
 Windows:
 ```` bash
 pip install -r .\requirements.txt
@@ -65,8 +67,13 @@ pytest -s .\qa_agent_unit_test.py
 This will be automated in the end and after the initial setup, won't be necessary. For completeness of this guide, this still should be mentioned.
 First Change into the 'QAChat\DataProcessing' folder and there run the main.py file by entering following into your terminal:
 
+Windows:
 ```` bash
 python.exe .\main.py
+````
+Unix:
+```` bash
+python ./main.py
 ````
 
 This can take quite some time, as there are already Machine Learning Models being used here. This will take even more time on the first time you run the program, as some models may need to be downloaded first. 
@@ -79,8 +86,13 @@ To start the Slack Bot change to the 'QA_Chat\Slack_Bot' folder.
 
 Then run:
 
+Windows:
 ```` bash
 python.exe .\qa_agent.py
+````
+Unix:
+```` bash
+python ./qa_agent.py
 ````
 
 As soon as you see the message: 'Bolt app is running!' in your terminal, the Slack Bot will react to any message it gets sent on Slack in its message tab.
