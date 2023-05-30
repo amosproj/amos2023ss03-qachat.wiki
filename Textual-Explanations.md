@@ -38,6 +38,7 @@ We recommend using Python as the programming language. Although the programming 
 
 ### LLM Model API and Embedding API
 For an initial prototype, the OpenAI API is likely the best choice since it is licensed under the MIT license, easy to use, and considered one of the best options in the market. We suggest exploring other models, such as LLaMA, in the future when time permits. Since everything is implemented against a common interface, swapping out models will be a straightforward process, and some are already implemented in LangChain.
+Currently, the embeddings are created by [instructor-xl](https://huggingface.co/hkunlp/instructor-xl), which showed the best performance in creating embeddings during our tests. For answering the questions, we chose [Wizard Mega](https://huggingface.co/openaccess-ai-collective/wizard-mega-13b), a LLaMA derivate, which seems to be the best open source model for our purposes at the moment. 
 
 ### Vectordatabase
 Supabase appears to be a promising option for the vector database. As an open-source alternative to Firebase, it includes a PostgreSQL database with embedding and similarity search support. Moreover, it is already implemented in LangChain.
