@@ -20,8 +20,13 @@ $env:PYTHONPATH += "PATH_TO_THE_REPOSITORY"
 
 First create the Virtual Python Enviroment:
 
+Windows:
 ```` bash
 python.exe -m venv venv
+````
+Unix:
+```` bash
+python -m venv venv
 ````
 
 After this activate it with:
