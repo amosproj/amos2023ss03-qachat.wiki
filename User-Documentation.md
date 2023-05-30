@@ -11,3 +11,4 @@ Abb.1 - Slack User Interface</br>
 
 
 # Use the QAChat-Bot
+After you started your conversation with the bot, you can ask it any question you want. After a short while, it will provide you with an appropriate answer if it found relevant information on the subject. If it did not find any appropriate information, the bot will usually inform the user that it cannot answer the question. 
