@@ -65,8 +65,13 @@ For the project you need a variety of tokens, to get the project running. These 
 
 For starting the implemented test first switch to the 'Testing' folder. Now you can run:
 
+Windows:
 ```` bash
 pytest -s .\qa_agent_unit_test.py
+```` 
+Unix:
+```` bash
+pytest -s ./qa_agent_unit_test.py
 ```` 
 
 ## 6. (Optional) - Loading Data into the Supabase Database
