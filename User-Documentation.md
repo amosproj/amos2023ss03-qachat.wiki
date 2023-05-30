@@ -12,4 +12,12 @@ Abb.1 - Slack User Interface</br>
 
 # Use the QAChat-Bot
 After you started your conversation with the bot, you can ask it any question you want. Keep in mind that the bot is designed to answer questions relating to QAware. The bot is not designed to answer general questions.
-After asking your question, it will provide you with an appropriate answer if it found relevant information on the subject. If it did not find any appropriate information, the bot will usually inform the user that it cannot answer the question. 
+After asking your question, it will provide you with an appropriate answer if it found relevant information on the subject. If it did not find any appropriate information, the bot will usually inform the user that it cannot answer the question.
+## Example
+**user: ** Who is responsible for travel expenses?
+  
+**QAbot: ** [INSERT NAME] is responsible for travel expenses according to my information.
+
+*user: ** Who won the most Nobel prizes?
+
+**QAbot: ** Sorry, I couldn't find any information on this topic.
