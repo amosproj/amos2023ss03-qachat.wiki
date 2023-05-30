@@ -36,13 +36,17 @@ Windows:
 ````
 Unix:
 ```` bash
-./venv/Scripts/activate
+./venv/bin/activate
 ````
-
+***
 Now you activated the environment and need to download the required dependencies:
-
+Windows:
 ```` bash
 pip install -r .\requirements.txt
+````
+Unix:
+```` bash
+pip install -r ./requirements.txt
 ````
 
 ## 4. Add the tokens to the project
