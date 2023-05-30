@@ -12,9 +12,15 @@ git clone https://github.com/amosproj/amos2023ss03-qachat
 
 Go to the cloned repository and there set the Python-Path. This will look something like:
 
-```` python
+Windows:
+```` bash
 $env:PYTHONPATH += "PATH_TO_THE_REPOSITORY"
 ````
+Unix:
+```` bash
+export PYTHONPATH=$PYTHONPATH:PATH_TO_THE_REPOSITORY
+````
+
 
 ## 3. Create python environment, activate it & load required dependencies
 
