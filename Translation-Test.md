@@ -36,7 +36,9 @@ Average: 0.48242593280450413
 Median: 0.5030570804423239
 Variance: 0.1130454832977345
 ````
-The Bleu-Score is used to evaluate the quality of a translation. ### TODO explain a little bit
+BLEU (bilingual evaluation understudy) is an algorithm for evaluating the quality of text which has been machine-translated from one natural language to another. Quality is considered to be the correspondence between a machine's output and that of a human. 
+BLEU's output is always a number between 0 and 1. This value indicates how similar the candidate text is to the reference texts, with values closer to 1 representing more similar texts. Few human translations will attain a score of 1, since this would indicate that the candidate is identical to one of the reference translations. For this reason, it is not necessary to attain a score of 1. 
+Since in our tests there was only one reference and the sentences were very short, even a median of 0.5 can be considered very good, due to the way the score is calculated.
 
 # Levenshtein-Score
 ````
