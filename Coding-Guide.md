@@ -3,7 +3,7 @@
 
 ## Take look into the [PEP 8- Syle Guide for Python](https://peps.python.org/pep-0008/)
 ## Code Layout
-- use default formatter on PyCharm
+- use default formatter on PyCharm (Ctrl+Alt+L)
 
 
 ## Naming Conventions 🐍
