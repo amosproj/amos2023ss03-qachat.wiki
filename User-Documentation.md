@@ -11,6 +11,15 @@ Abb.1 - Slack User Interface</br>
 4. Click on 'Nachrichten'/'Messages' above the QAChat Logo.
 5. Now start your conversation with the bot. More on what you can do with the bot, see the next section.
 
+# Add Bot to Channel in Slack
+![integrate_bot_to_channel](https://github.com/amosproj/amos2023ss03-qachat/assets/37368423/ea3e1d64-aff4-4c1a-9726-757f5b9335c1)
+
+1. Select channel where you want to add bot.
+2. Click on channel details.
+3. Select 'Integration' tab.
+4. Click on the 'Add App' Button.
+5. Select the QAChat.
+
 
 # Use the QAChat-Bot
 After you started your conversation with the bot, you can ask it any question you want. Keep in mind that the bot is designed to answer questions relating to QAware. The bot is not designed to answer general questions.
