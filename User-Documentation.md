@@ -11,7 +11,7 @@ Abb.1 - Slack User Interface</br>
 4. Click on 'Nachrichten'/'Messages' above the QAChat Logo.
 5. Now start your conversation with the bot. More on what you can do with the bot, see the next section.
 
-# Add Messages from a Slack Channel to a Information Database of Chatbot
+# Add Messages from a Slack Channel to Information Database of Chatbot
 
 If you want the chatbot to answer questions based on the messages from a slack channel, you have to add the bot to your channel.
 With this the chatbot can read and store the messages in his information database, where all his answers are based on that database. Your slack channel need to be public.
