@@ -1,4 +1,4 @@
-**Date: 30.05.2023**
+**Date: 03.06.2023**
 
 For a user to use the SlackBot service there is no installation or login required. The only thing the user has to do, is to add the Bot to his Slack-Space as an Application.
 
@@ -11,7 +11,11 @@ Abb.1 - Slack User Interface</br>
 4. Click on 'Nachrichten'/'Messages' above the QAChat Logo.
 5. Now start your conversation with the bot. More on what you can do with the bot, see the next section.
 
-# Add Bot to Channel in Slack
+# Add Messages from a Slack Channel to a Information Database of Chatbot
+
+If you want the chatbot to answer questions based on the messages from a slack channel, you have to add the bot to your channel.
+With this the chatbot can read and store the messages in his information database, where all his answers are based on that database. Your slack channel need to be public.
+
 ![integrate_bot_to_channel](https://github.com/amosproj/amos2023ss03-qachat/assets/37368423/ea3e1d64-aff4-4c1a-9726-757f5b9335c1)
 
 1. Select channel where you want to add bot.
