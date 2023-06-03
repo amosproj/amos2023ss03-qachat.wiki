@@ -35,7 +35,8 @@ Next to the submenu 'Bots'. There are two main things we will edit here, the fir
 ***
 
 The last tab we will check is 'Permissions' which will lead us to 'OAuth & Permissions'. Under the header Scopes add the following scopes:
-![image](https://github.com/amosproj/amos2023ss03-qachat/assets/29579705/8ebe60f6-6034-49c4-9f5d-768459c54a5e)
+![image](https://github.com/amosproj/amos2023ss03-qachat/assets/29579705/2415bdc6-1ac7-4dff-81e5-5dc008ed4646)
+
 
 This list can be reduced or extended by whatever your bot needs.
 
@@ -84,3 +85,23 @@ Functions that we pass to our application can accept special parameters such as 
 ```
 
 For a full list of events the slack bot can handle please refer to its [documentation](https://slack.dev/bolt-python/concepts). 
+
+# Reading Messages from history using the Bot:
+If you want to read the messages of channels, where the bot is part of, you first need to know the channel id to request the messages of a channel. Therfore one need to:
+```python
+    def fetch_conversations(self):
+        try:
+            # Call the conversations.list method using the WebClient
+            result = self.client.conversations_list()
+            #the list of conversations one can get from result["channels"]
+        except SlackApiError as e:
+            print("Error fetching conversations: {}".format(e))
+```
+
+Now one can get the messages from the channel with a call of:
+```python
+ self.client.conversations_history(channel=channel_id, oldest=oldest)
+```
+The channel attribute being the channel_id and oldest a timestamp to which the messages will be read back.
+
+Attention!: The bot can only read messages, where he is part of, therefore filtering the conversation-list by checking for the attribute conversation["is_member"].
