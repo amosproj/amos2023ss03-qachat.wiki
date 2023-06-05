@@ -79,7 +79,13 @@ pytest -s ./qa_agent_unit_test.py
 
 ## 6. (Optional) - Loading Data into the Supabase Database
 This will be automated in the end and after the initial setup, won't be necessary. For completeness of this guide, this still should be mentioned.
-First Change into the 'QAChat\DataProcessing' folder and there run the main.py file by entering following into your terminal:
+First make sure you installed poppler. This is needed, if pdf files need to be analyzed as pictures. Therefore on a Mac with homebrew one can run:
+```` bash
+brew install poppler
+````
+On other you will need to install it manually. Please look this up.
+
+After that, change into the 'QAChat\DataProcessing' folder and there run the main.py file by entering following into your terminal:
 
 **Windows:**
 ```` bash
