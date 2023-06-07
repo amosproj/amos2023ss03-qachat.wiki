@@ -28,7 +28,10 @@ With this the chatbot can read and store the messages in his information databas
 # Use the QAChat-Bot
 After you started your conversation with the bot, you can ask it any question you want. Keep in mind that the bot is designed to answer questions relating to QAware. The bot is not designed to answer general questions.
 After asking your question, it will provide you with an appropriate answer if it found relevant information on the subject. If it did not find any appropriate information, the bot will usually inform the user that it cannot answer the question.
-## Example
+
+For supported Languages: The SlackBot supports every language that DeepL supports. You just write in the language you prefer and it will answer you back in this language. So if you feel more comfortable to ask in Spanish go ahead. German, that's also great! Or maybe even French - Thats also fine.
+
+## Some Examples
 > **user:** Who is responsible for travel expenses?
 >   
 > **QAbot:** [INSERT NAME] is responsible for travel expenses according to my information.
