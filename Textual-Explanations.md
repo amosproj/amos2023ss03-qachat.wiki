@@ -41,7 +41,7 @@ For an initial prototype, the OpenAI API is likely the best choice since it is l
 Currently, the embeddings are created by [instructor-xl](https://huggingface.co/hkunlp/instructor-xl), which showed the best performance in creating embeddings during our tests. For answering the questions, we chose [Wizard Mega](https://huggingface.co/openaccess-ai-collective/wizard-mega-13b), a LLaMA derivate, which seems to be the best open source model for our purposes at the moment. 
 
 ### Vectordatabase
-Supabase appears to be a promising option for the vector database. As an open-source alternative to Firebase, it includes a PostgreSQL database with embedding and similarity search support. Moreover, it is already implemented in LangChain.
+Supabase appears to be a promising option for the vector database. As an open-source alternative to Firebase, it includes a PostgreSQL database with embedding and similarity search support. Moreover, it is already implemented in LangChain. To ensure fast and good results, we split long texts into shorter chunks. This is done by using the NaturalLanguageToolKit(NLTK) from Langchain. There only needs to be set a ChunkSize and ChunkOverlap as needed and it will split up the text. The resulting DataInformations get added a chunk-index to later identify the order of multiple text chunks.
 
 ### Cloud Infrastructure
 Cloud infrastructure is necessary for hosting our SlackBot, QABot, and executing the preprocessing. Since the customer uses Google Cloud, it is recommended that we also utilize Google Cloud for consistency and integration purposes.
