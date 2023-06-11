@@ -1,4 +1,4 @@
-Author: Amela Pucic, Hafidz Arifin, Jesse Palarus
+Author: Amela Pucic, Hafidz Arifin, Jesse Palarus  
 Date: May 2023
 ## Results
 
