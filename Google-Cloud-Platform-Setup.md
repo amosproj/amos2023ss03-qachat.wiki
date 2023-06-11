@@ -89,7 +89,6 @@ https://cloud.google.com/sdk/gcloud.
     sudo python3 install_gpu_driver.py
     cd ../../
     ```
-    This command allows incoming TCP traffic on port 80 from any source IP address.
 
 11. Install Miniconda by running the following commands:
     ```shell
