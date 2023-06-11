@@ -17,7 +17,7 @@ https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-Platform-Setup
     ```
     GOOGLE_CLOUD_QA_BOT=http://<STATIC-IP>:80
     ```
-    Replace the `<STATIC-IP>` with the one that is marked in orange in step 3.
+    Replace the `<STATIC-IP>` with the one that is marked in orange in step 3. Or you can download the token.env file from our [secure channel](https://cp.sync.com/files/3557120321)
 
 # Steps to Run/Stop
 1. [Open the Google Cloud Console](https://console.cloud.google.com/welcome?hl=de&project=qachat-381508).
