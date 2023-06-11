@@ -1,18 +1,16 @@
-Author: Hafidz Arifin Date: 17.05.23
-Author: Jesse Palarus Date: 17.05.23
+Author: Hafidz Arifin  
+Author: Jesse Palarus  
+Date: 17.05.23
 
-This is a simple guide to setting up and running the QABot.
+This is a simple guide to setting up and running the QABot. The QABot is a Python application that uses the instructor-xl for embedding from HuggingFace and the wizard-mega LLM model to answer user questions based on the context retrieved from a Supabase database.
 
-The QABot is a Python application that uses the instructor-xl for embedding from HuggingFace and the wizard-mega LLM
-model to answer user questions based on the context retrieved from a Supabase database.
-
-### Requirements
+# Prerequisites
 
 * Supabase account
 * Access to supabase project
 * Required python packages (in QAChat\environment.yml)
 
-### Configuration
+# Configuration
 
 1. Create file with the name 'tokens.env' in QAChat directory.
 2. Paste the following in the newly created file:
@@ -25,12 +23,12 @@ model to answer user questions based on the context retrieved from a Supabase da
    key. You can find it [here](https://app.supabase.com/projects) under Project 'QAChat' > Settings > API.
 4. Replace `<your-deepl-token>` with actual DeepL token that was sent to you via Email from our client.
 
-### First Run
+# First Run
 
 During the first run of the QABot, it will download the required models and embeddings, which might take some time. This
 is a one-time operation, and for subsequent runs, the QABot will use the previously downloaded models and embeddings.
 
-### Running the QABot Test
+# Running the QABot Test
 
 To run the QABot test, navigate to the directory QA_Bot and run the following command:
 
@@ -38,7 +36,7 @@ To run the QABot test, navigate to the directory QA_Bot and run the following co
 python test_qa_bot.py
 ````
 
-### Performance
+# Performance
 
 Currently, for testing purposes, the LLM runs on the CPU and might therefore be slower in answering questions. However,
 it can be easily configured to run on GPUs for better performance.
