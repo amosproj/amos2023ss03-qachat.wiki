@@ -1,4 +1,4 @@
-Author: Felix Nützel, Emanuel Erben
+Author: Felix Nützel, Emanuel Erben  
 Date: Mai 2023
 
 For translation, we use the DeepL API. With this, one can send any text to the service and specify what language the text should be translated to. 
