@@ -17,7 +17,7 @@ https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-Platform-Setup
     ```
     GOOGLE_CLOUD_QA_BOT=http://<STATIC-IP>:80
     ```
-
+    Replace the `<STATIC-IP>` with the one that is marked in orange in step 3.
 
 # Steps to Run/Stop
 1. [Open the Google Cloud Console](https://console.cloud.google.com/welcome?hl=de&project=qachat-381508).
@@ -29,7 +29,7 @@ https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-Platform-Setup
 
 3. Click on the `⋮` (3 dots) of qa-bot VM-instance
 
-    ![image](https://github.com/amosproj/amos2023ss03-qachat/assets/37368423/efcb86e1-ec54-4354-94b0-97bfcb4ac319)
+    ![image](https://github.com/amosproj/amos2023ss03-qachat/assets/37368423/a9050cd6-4515-4bd3-8938-d7385db133c6)
 
 4. Click on `Start/Resume` or `Stop`
 
@@ -37,4 +37,4 @@ https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-Platform-Setup
 
 # Hints
 * It needs some time to run and stop the QABot-Server (1-2min).
-* It costs money when it runs, so dont forget to stop.
+* It costs **money** when it runs, so dont forget to stop.
