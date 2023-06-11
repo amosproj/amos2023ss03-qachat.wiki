@@ -1,5 +1,5 @@
-Author: Jesse Tim Palarus, Amela Pucic, Hafidz Arifin
-Date: Mai 2023
+Author: Jesse Tim Palarus, Amela Pucic, Hafidz Arifin  
+Date: May 2023
 
 To test the different embedding algorithms, we have created three datasets with question and answer pairs (200 each). One consists of English questions, one of German questions, and the other is the German translated into English using DeepL.
 
