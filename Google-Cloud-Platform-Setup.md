@@ -4,6 +4,9 @@ Date: 11.06.23
 
 This documentation provides instructions for setting up and configuring the Google Cloud environment to run a ChatBot using the provided commands. Please follow the steps below to ensure a successful setup.
 
+# Note
+This is only necessary to configure once per Google Cloud project. For our QAChat this is already done!
+
 # Prerequisites
 Before you begin, make sure you have the following:
 
@@ -140,9 +143,15 @@ https://cloud.google.com/sdk/gcloud.
     Press `Ctrl`+`C` to stop the server once it is running.
 
 
-19. Add metadata to the instance to run the startup script:
+19. Make the qa_bot start at bot:
     ```shell
-    gcloud compute instances add-metadata qa-bot --metadata-from-file startup-script=./startup_script.sh
+    sudo mv qa_bot.service /etc/systemd/system/
+    sudo systemctl enable qabot
+    ```
+
+20. Exit the ssh connection:
+    ```shell
+    exit
     ```
 
 
