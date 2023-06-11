@@ -10,7 +10,7 @@
   - [Slack Bot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Setup)
   - [QABot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/QABot-Setup-Guide)
   - [Google Cloud Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-Platform-Setup)
-
+  - [Run/Stop Google Cloud](https://github.com/amosproj/amos2023ss03-qachat/wiki/Run-Google-Cloud-Platform)
 </details>
 
 ***
