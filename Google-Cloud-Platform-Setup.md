@@ -121,7 +121,7 @@ https://cloud.google.com/sdk/gcloud.
     git clone https://github.com/amosproj/amos2023ss03-qachat.git -b feature/93_google_cloud_llm
     cd amos2023ss03-qachat/QAChat/
     ```
-
+    Later when this is merged in to main "-b feature/93_google_cloud_llm" isn't necessary any more
 
 16. Create a token environment file:
     ```shell
