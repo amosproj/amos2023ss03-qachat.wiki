@@ -126,7 +126,7 @@ https://cloud.google.com/sdk/gcloud.
     ```shell
     nano tokens.env
     ```
-    Edit the file and add the required tokens. Save and exit the editor.
+    Edit the file and add the required tokens which you will find [here](https://cp.sync.com/files/3557120321). Save and exit the editor.
 
 
 17. Navigate to the QA_Bot directory and install the Python dependencies:
