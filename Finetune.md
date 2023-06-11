@@ -1,5 +1,7 @@
 
-Author: Jesse Palarus Date: 23.04.23
+Author: Jesse Palarus  
+Date: 23.04.23
+
 ### Description
 Finetuning is the process of training an LLM on a smaller, task-specific dataset, allowing the model to finetune its knowledge and adapt to particular use cases.
 To do so, the (some) weights of the LLM are unfrozen and trained with the task-specific dataset. 
