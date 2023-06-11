@@ -1,6 +1,8 @@
-Author: Jesse Palarus 
-Author: Hafidz Arifin 
+Author: Jesse Palarus  
+Author: Hafidz Arifin  
 Date: 11.06.23
+
+This documentation provides instructions for setting up and configuring the Google Cloud environment to run a ChatBot using the provided commands. Please follow the steps below to ensure a successful setup.
 
 # Prerequisites
 Before you begin, make sure you have the following:
