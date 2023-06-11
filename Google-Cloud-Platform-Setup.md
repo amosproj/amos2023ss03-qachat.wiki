@@ -157,35 +157,35 @@ https://cloud.google.com/sdk/gcloud.
 
 20. Create an address for the instance:
     ```shell
-    gcloud compute addresses create qa-bot-address --region=europe-west2
+    gcloud compute addresses create qa-bot-address --region=<Region>
     ```
 
 
 21. Stop the instance:
     ```shell
-    gcloud compute instances stop qa-bot --zone=europe-west2-a
+    gcloud compute instances stop qa-bot --zone=<Region>
     ```
 
 22. Delete the external access configuration:
     ```shell
-    gcloud compute instances delete-access-config qa-bot --zone=europe-west2-a --access-config-name "external-nat"
+    gcloud compute instances delete-access-config qa-bot --zone=<Region> --access-config-name "external-nat"
     ```
 
 23. Describe the address to retrieve the IP:
     ```shell
-    gcloud compute addresses describe qa-bot-address --region=europe-west2 --format='get(address)'
+    gcloud compute addresses describe qa-bot-address --region=<Region> --format='get(address)'
     ```
 
 24. Add the access configuration with the assigned IP:
     ```shell
-    gcloud compute instances add-access-config qa-bot --zone=europe-west2-a --address=<Address>
+    gcloud compute instances add-access-config qa-bot --zone=<Region> --address=<Address>
     ```
     Replace `<Address>` with the IP address obtained from the previous step.
 
 
 25. Start the instance:
     ```shell
-    gcloud compute instances start qa-bot --zone=europe-west2-a
+    gcloud compute instances start qa-bot --zone=<Region>
     ```
 
 Congratulations! You have successfully set up and configured the Google Cloud environment for running the ChatBot. The ChatBot should now be accessible at the assigned IP address.
