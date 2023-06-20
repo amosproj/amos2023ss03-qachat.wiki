@@ -77,6 +77,7 @@ Before you begin, make sure you have the following:
     python -m spacy download xx_ent_wiki_sm
     cd ..
     nano tokens.env
+    nano client_secrets.json
 
     ```
 
