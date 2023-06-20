@@ -30,7 +30,7 @@
   <summary><h2>Hosting</h2></summary>
 
   - [Slack Bot Hosting](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Deployment)
-  - [LLM Server Hostring](https://github.com/amosproj/amos2023ss03-qachat/wiki/LLM-Server-Hosting)
+  - [LLM Server Hosting](https://github.com/amosproj/amos2023ss03-qachat/wiki/LLM-Server-Hosting)
    </details>
 
   <details open>
