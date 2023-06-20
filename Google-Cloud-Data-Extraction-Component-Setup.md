@@ -59,7 +59,7 @@ Before you begin, make sure you have the following:
     exit
  
     ```
-7.  Reconnect with the VM and clone the project:
+7.  Reconnect with the VM, clone the project and set the teokens file:
 
     Reconnect:
     ```shell
@@ -69,8 +69,14 @@ Before you begin, make sure you have the following:
 
     ```shell
     git clone https://github.com/amosproj/amos2023ss03-qachat.git 
-    cd amos2023ss03-qachat/QAChat/Data_Processing
+    cd amos2023ss03-qachat/
+    export PYTHONPATH="$PYTHONPATH:$(pwd)"
+    cd QAChat/Data_Processing
     pip install -r requirements.txt
+    python -m spacy download de_core_news_sm
+    python -m spacy download xx_ent_wiki_sm
+    cd ..
+    nano tokens.env
 
     ```
 
