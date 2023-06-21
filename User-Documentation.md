@@ -24,7 +24,7 @@ With this the chatbot can read and store the messages in his information databas
 4. Click on the 'Add App' Button.
 5. Select the QAChat.
 
-# Loading Data from Slack and the linked  
+# Loading Data from Confluence and the linked Google Docs 
 Besides Slack, we also use the Data of the confluence pages to search for your answers. As there are also some Google Documents linked to them, that contain a lot of useful information, we also load the data from linked Google Docs. If you do not want a confluence Page scanned by the bot, please contact the Responsible Person for the SlackBot. They can add them to a blacklist, so they don't get scanned.
 
 
