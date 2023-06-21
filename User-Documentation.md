@@ -24,6 +24,9 @@ With this the chatbot can read and store the messages in his information databas
 4. Click on the 'Add App' Button.
 5. Select the QAChat.
 
+# Loading Data from Slack and the linked  
+Besides Slack, we also use the Data of the confluence pages to search for your answers. As there are also some Google Documents linked to them, that contain a lot of useful information, we also load the data from linked Google Docs. If you do not want a confluence Page scanned by the bot, please contact the Responsible Person for the SlackBot. They can add them to a blacklist, so they don't get scanned.
+
 
 # Use the QAChat-Bot
 After you started your conversation with the bot, you can ask it any question you want. Keep in mind that the bot is designed to answer questions relating to QAware. The bot is not designed to answer general questions.
@@ -42,3 +45,6 @@ For supported Languages: The SlackBot supports every language that DeepL support
 > **user:** Who won the most Nobel prizes?
 >
 > **QAbot:** Sorry, I couldn't find any information on this topic.
+
+# Notes:
+Since all data is internally translated into English for processing, there may be very rare cases of accidental translation of names, which can lead to problems. To prevent this, special name identifiers have been added to the program flow. However, if you encounter a name that seems strange and cannot find it, please consider the possibility that it may be a name accidentally translated by the translator.
