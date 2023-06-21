@@ -16,7 +16,7 @@
 </details>
 
 ***
-<details open>
+<details>
 
   <summary><h1>Research</h1></summary>
 
