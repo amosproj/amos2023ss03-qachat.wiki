@@ -59,6 +59,14 @@ pip install -r .\requirements.txt
 pip install -r ./requirements.txt
 ````
 
+When running the DataProcessing there can be a problem, that it can not find the needed spacy packages. It will be something like can not find package de_name_name_sm. To fix this download the needed models. Therefore after installing the requirements run the following commands:
+
+```` bash
+python -m spacy download xx_ent_wiki_sm
+python -m spacy download de_core_news_sm
+````
+
+
 ## 4. Add the tokens to the project
 
 For the project you need a variety of tokens, to get the project running. These are 3 Slack, 2 Supabase, 1 DeepL, 1 Tessdata and 3 Confluence Tokens. Add them by creating a file called 'tokens.env' in the 'QAChat' Folder. The tokens you either need to get from the services themselves, as described in the associated Wiki Pages, or get them from the [secure channel](https://cp.sync.com/files/3557120321).<br>
