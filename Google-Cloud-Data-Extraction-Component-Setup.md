@@ -100,7 +100,7 @@ Before you begin, make sure you have the following:
     #!/bin/bash
     export PYTHONPATH=$PYTHONPATH:/root/amos2023ss03-qachat/
 
-    env_file="/root/amos2023ss03-qachat/QAChat/tokens.env"
+    env_file="/root/amos2023ss03-qachat/tokens.env"
     while IFS= read -r line || [ -n "$line" ]; do
        export "$line"
        echo "Loaded: $line"
