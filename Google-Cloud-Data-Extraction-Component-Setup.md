@@ -6,11 +6,14 @@ This documentation provides instructions for setting up and configuring the Goog
 
 # Prerequisites
 Before you begin, make sure you have the following:
+- Google Cloud account
+- Project ID
+- Billing account connected to the project
 
 # Configuration Steps
 1. Open the Google Cloud Console and sign in to your Google Cloud account.
 
-2. Initialize the project where you want to run the SlackBot. You can do this by running the following command in the terminal:
+2. Initialize google cloud. You can do this by running the following command in the terminal:
 
     ```shell
     gcloud init
@@ -75,12 +78,41 @@ Before you begin, make sure you have the following:
     pip install -r requirements.txt
     python -m spacy download de_core_news_sm
     python -m spacy download xx_ent_wiki_sm
- 
-   ```
-   Add API credentials 
+    ```
+
+    Add API credentials:
+
     ```shell
-   nano /root/amos2023ss03-qachat/tokens.env
-   nano /root/amos2023ss03-qachat/QAChat/Data_Processing/credentials_file.json
- 
-   ```
+    nano /root/amos2023ss03-qachat/tokens.env
+    nano /root/amos2023ss03-qachat/QAChat/Data_Processing/credentials_file.json
+    ```
+8.  Add startup script:
+    this script ensure that the vm will be shout down after finish the task.
+
+    click on the name of the vm, as in the picture:
+    <img width="1179" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/5be283da-f1de-4ece-93a5-5248a9173505">
+    
+    then click on Edit, as in the picture:
+    <img width="1113" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/1f8fcd2d-1dc7-4681-91e0-2d2674a8279e">
+    
+    scroll down to Metadata and add the following startup script, as in the picture:
+    ```shell
+    #!/bin/bash
+    export PYTHONPATH=$PYTHONPATH:/root/amos2023ss03-qachat/
+
+    env_file="/root/amos2023ss03-qachat/QAChat/tokens.env"
+    while IFS= read -r line || [ -n "$line" ]; do
+       export "$line"
+       echo "Loaded: $line"
+    done < "$env_file"
+
+    /home/ubuntu/miniconda3/bin/python /root/amos2023ss03-qachat/QAChat/Data_Processing/main.py
+
+    sudo shutdown -h now
+    ```
+    <img width="542" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/17d9adf5-f95e-4a55-b7ac-94c44dfc877b">
+    
+    finally click on save.
+
+
 
