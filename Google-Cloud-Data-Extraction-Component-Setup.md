@@ -102,8 +102,9 @@ Before you begin, make sure you have the following:
 
     env_file="/root/amos2023ss03-qachat/tokens.env"
     while IFS= read -r line || [ -n "$line" ]; do
+       line="${line// /}"    # Replace space with nothing
+       line="${line//\"/}"   # Replace double quotes with nothing
        export "$line"
-       echo "Loaded: $line"
     done < "$env_file"
 
     /home/ubuntu/miniconda3/bin/python /root/amos2023ss03-qachat/QAChat/Data_Processing/main.py
