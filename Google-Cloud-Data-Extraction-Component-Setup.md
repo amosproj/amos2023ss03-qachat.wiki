@@ -106,7 +106,7 @@ Before you begin, make sure you have the following:
        line="${line//\"/}"   # Replace double quotes with nothing
        export "$line"
     done < "$env_file"
-
+    export CREDENTIALS_JSON_FILE=/root/amos2023ss03-qachat/QAChat/Data_Processing/credentials_file.json
     /home/ubuntu/miniconda3/bin/python /root/amos2023ss03-qachat/QAChat/Data_Processing/main.py
 
     sudo shutdown -h now
