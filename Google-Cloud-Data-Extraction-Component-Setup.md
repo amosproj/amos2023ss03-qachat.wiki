@@ -75,9 +75,12 @@ Before you begin, make sure you have the following:
     pip install -r requirements.txt
     python -m spacy download de_core_news_sm
     python -m spacy download xx_ent_wiki_sm
-    cd ..
-    nano tokens.env
-    nano client_secrets.json
-
-    ```
+ 
+   ```
+   Add API credentials 
+    ```shell
+   nano /root/amos2023ss03-qachat/tokens.env
+   nano /root/amos2023ss03-qachat/QAChat/Data_Processing/credentials_file.json
+ 
+   ```
 
