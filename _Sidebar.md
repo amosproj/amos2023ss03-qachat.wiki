@@ -13,6 +13,7 @@
   - [Run/Stop Google Cloud](https://github.com/amosproj/amos2023ss03-qachat/wiki/Run-Google-Cloud-Platform)
   - [Goolge Cloud SlackBot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-SlackBot-Setup)
   - [Google Drive Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Drive-Setup)
+  - [Google Cloud Database Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-DB-Setup)
 </details>
 
 ***
