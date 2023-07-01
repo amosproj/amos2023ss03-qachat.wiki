@@ -13,15 +13,21 @@ This is a simple guide to setting up and running the QABot. The QABot is a Pytho
 # Configuration
 
 1. Create file with the name 'tokens.env' in QAChat directory.
-2. Paste the following in the newly created file:
+2. Paste the following in the newly created file (you can also find it in our secure channel sync.com):
     ````
     SUPABASE_URL=<your-supabase-url>
     SUPABASE_SERVICE_KEY=<your-supabase-service-key>
     DEEPL_TOKEN=<your-deepl-token>
+    HF_DATASETS_DOWNLOADED_DATASETS_PATH=/srv/work/python/hugging_face/
+    CONFLUENCE_ADDRESS=<confluence-link>
+    CONFLUENCE_USERNAME=<email-adress-for-confluence>
+    CONFLUENCE_TOKEN=<api-token>
     ````
 3. Replace `<your-supabase-url>` and `<your-supabase-service-key>` with the actual Supabase URL and Supabase service
    key. You can find it [here](https://app.supabase.com/projects) under Project 'QAChat' > Settings > API.
 4. Replace `<your-deepl-token>` with actual DeepL token that was sent to you via Email from our client.
+5. Replace `<confluence-link>` and `<email-adress-for-confluence>` with the confluence link and gmail-adress that was sent to you by our client
+6. Replace `<api-token>` with your API Token that you can generate here https://id.atlassian.com/manage-profile/security/api-tokens. Please make sure you are logged in with the correct account. If the link doesn't work: In Confluence, select your profile picture at the top right of the screen, then choose  Settings > Security > create Personal Access Tokens.
 
 # First Run
 
