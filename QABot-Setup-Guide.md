@@ -26,7 +26,7 @@ This is a simple guide to setting up and running the QABot. The QABot is a Pytho
 3. Replace `<your-supabase-url>` and `<your-supabase-service-key>` with the actual Supabase URL and Supabase service
    key. You can find it [here](https://app.supabase.com/projects) under Project 'QAChat' > Settings > API.
 4. Replace `<your-deepl-token>` with actual DeepL token that was sent to you via Email from our client.
-5. Replace `<confluence-link>` and `<email-adress-for-confluence>` with the confluence link and gmail-adress that was sent to you by our client
+5. Replace `<confluence-link>` and `<email-adress-for-confluence>` with the confluence link and gmail-adress that was sent to you by our client.
 6. Replace `<api-token>` with your API Token that you can generate here https://id.atlassian.com/manage-profile/security/api-tokens. Please make sure you are logged in with the correct account. If the link doesn't work: In Confluence, select your profile picture at the top right of the screen, then choose  Settings > Security > create Personal Access Tokens.
 
 # First Run
