@@ -62,6 +62,15 @@ https://cloud.google.com/sdk/gcloud.
     ```
     Replace `<Region>` with the region of your instance.
 
+    If you have problem with last command. You can click on the dropdown menu and then on view gcloud command. The command can be used on your local shell.
+    <img width="1043" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/c23bfedd-8f7c-4ca5-9643-0493652f4473">
+
+    After you are on the machine, enter the following command to get in root user:
+
+    ```shell
+    sudo su -
+    ```
+
 7.  Install dependencies:
     ```shell
     sudo apt update
@@ -76,7 +85,6 @@ https://cloud.google.com/sdk/gcloud.
     git clone https://github.com/amosproj/amos2023ss03-qachat.git
     cd amos2023ss03-qachat/
     export PYTHONPATH="$PYTHONPATH:$(pwd)"
-    cd QA_Chat
     ```
 
 9. Create a token environment file:
@@ -88,7 +96,7 @@ https://cloud.google.com/sdk/gcloud.
 
 10. Navigate to the SlackBot directory and install the Python dependencies:
     ```shell
-    cd Slack_Bot/
+    cd QAChat/Slack_Bot/
     pip install -r requirements.txt
     ```
 
@@ -100,3 +108,30 @@ https://cloud.google.com/sdk/gcloud.
 
 
 Congratulations! You have successfully set up and configured the Google Cloud environment for running the SlackBot.
+-------------
+Now add startup script:
+    this script ensure that the vm will start when the system start.
+
+    click on the name of the vm, as in the picture:
+    <img width="1179" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/5be283da-f1de-4ece-93a5-5248a9173505">
+    
+    then click on Edit, as in the picture:
+    <img width="1113" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/1f8fcd2d-1dc7-4681-91e0-2d2674a8279e">
+    
+    scroll down to Metadata and add the following startup script, as in the picture:
+    ```shell
+    #!/bin/bash
+    export PYTHONPATH=$PYTHONPATH:/root/amos2023ss03-qachat/
+
+    env_file="/root/amos2023ss03-qachat/tokens.env"
+    while IFS= read -r line || [ -n "$line" ]; do
+       line="${line// /}"    # Replace space with nothing
+       line="${line//\"/}"   # Replace double quotes with nothing
+       export "$line"
+    done < "$env_file"
+
+    /usr/bin/python3 /root/amos2023ss03-qachat/QAChat/Slack_Bot/qa_agent.py
+    ```
+    <img width="542" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/17d9adf5-f95e-4a55-b7ac-94c44dfc877b">
+    
+    finally click on save.
