@@ -109,29 +109,31 @@ https://cloud.google.com/sdk/gcloud.
 
 Congratulations! You have successfully set up and configured the Google Cloud environment for running the SlackBot.
 -------------
+
+
 Now add startup script:
-    this script ensure that the vm will start when the system start.
+this script ensure that the vm will start when the system start.
 
-    click on the name of the vm, as in the picture:
-    <img width="1179" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/5be283da-f1de-4ece-93a5-5248a9173505">
+click on the name of the vm, as in the picture:
+<img width="1179" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/5be283da-f1de-4ece-93a5-5248a9173505">
     
-    then click on Edit, as in the picture:
-    <img width="1113" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/1f8fcd2d-1dc7-4681-91e0-2d2674a8279e">
+then click on Edit, as in the picture:
+<img width="1113" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/1f8fcd2d-1dc7-4681-91e0-2d2674a8279e">
     
-    scroll down to Metadata and add the following startup script, as in the picture:
-    ```shell
-    #!/bin/bash
-    export PYTHONPATH=$PYTHONPATH:/root/amos2023ss03-qachat/
+scroll down to Metadata and add the following startup script, as in the picture:
+```shell
+#!/bin/bash
+export PYTHONPATH=$PYTHONPATH:/root/amos2023ss03-qachat/
 
-    env_file="/root/amos2023ss03-qachat/tokens.env"
-    while IFS= read -r line || [ -n "$line" ]; do
-       line="${line// /}"    # Replace space with nothing
-       line="${line//\"/}"   # Replace double quotes with nothing
-       export "$line"
-    done < "$env_file"
+env_file="/root/amos2023ss03-qachat/tokens.env"
+while IFS= read -r line || [ -n "$line" ]; do
+    line="${line// /}"    # Replace space with nothing
+    line="${line//\"/}"   # Replace double quotes with nothing
+    export "$line"
+done < "$env_file"
 
-    /usr/bin/python3 /root/amos2023ss03-qachat/QAChat/Slack_Bot/qa_agent.py
-    ```
-    <img width="542" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/17d9adf5-f95e-4a55-b7ac-94c44dfc877b">
+/usr/bin/python3 /root/amos2023ss03-qachat/QAChat/Slack_Bot/qa_agent.py
+```
+<img width="542" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/17d9adf5-f95e-4a55-b7ac-94c44dfc877b">
     
-    finally click on save.
+finally click on save.
