@@ -50,7 +50,14 @@ Before you begin, make sure you have the following:
     gcloud compute ssh --zone <Region> "root@data-retriver"
     ```
     Replace `<Region>` with the region of your instance.
+    
+    If you have problem with last command. You can click on the dropdown menu and then on view gcloud command. The command can be used on your local shell.
+    <img width="1043" alt="image" src="https://github.com/amosproj/amos2023ss03-qachat/assets/33463794/c23bfedd-8f7c-4ca5-9643-0493652f4473">
 
+    After you are on the machine, enter the following command to get in root user:
+    ```shell
+    sudo su -
+    ```
 
 7.  Update the OS and install Anaconda:
     ```shell
@@ -76,6 +83,9 @@ Before you begin, make sure you have the following:
     export PYTHONPATH="$PYTHONPATH:$(pwd)"
     cd QAChat/Data_Processing
     pip install -r requirements.txt
+    conda install -c conda-forge poppler
+    sudo apt-get install tesseract-ocr tesseract-ocr-deu
+    pip install pdf2image
     python -m spacy download de_core_news_sm
     python -m spacy download xx_ent_wiki_sm
     ```
@@ -106,7 +116,9 @@ Before you begin, make sure you have the following:
        line="${line//\"/}"   # Replace double quotes with nothing
        export "$line"
     done < "$env_file"
+
     export CREDENTIALS_JSON_FILE=/root/amos2023ss03-qachat/QAChat/Data_Processing/credentials_file.json
+
     /home/ubuntu/miniconda3/bin/python /root/amos2023ss03-qachat/QAChat/Data_Processing/main.py
 
     sudo shutdown -h now
