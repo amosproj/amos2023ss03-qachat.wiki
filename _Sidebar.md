@@ -63,6 +63,7 @@
   - [Textual Explanations](https://github.com/amosproj/amos2023ss03-qachat/wiki/Textual-Explanations)
   - [Communication Protocols](https://github.com/amosproj/amos2023ss03-qachat/wiki/Communication-Protocols)
   - [Update Confluence's Content](https://github.com/amosproj/amos2023ss03-qachat/wiki/Update-Confluence's-Content-in-DB)
+  - [Visualize DB](https://github.com/amosproj/amos2023ss03-qachat/wiki/DB-Visualization)
 
 
   </details>
