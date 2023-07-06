@@ -24,6 +24,8 @@ By running `python db_info.py <index_name> <condition_string>` you can apply fil
 
 ### Examples
 **1Equalconfluence:** This means the second property has to be equal to "confluence" (In case of _Embeddings_ the second one would be _type_)
+
 **2GreaterThan2023-06-05:** The date in the third property has to be greater (later) than June 5th 2023 (In case of _Embeddings_ the third one would be _last_changed_
+
 **3Like'\*test\*':** This will give you the contents of the fourth property that contain "test" in it (In case of _Embeddings_ the fourth one would be _text_)
 
