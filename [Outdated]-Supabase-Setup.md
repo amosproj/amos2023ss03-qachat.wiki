@@ -2,6 +2,8 @@
 
 **Date:** May 2023
 
+###  _Outdated, since Weaviate is currently used as our database (13.07.23)_
+
 # Guide
 
 1. Create a Supabase account.
