@@ -1,9 +1,7 @@
 **Date: 30.05.2023**
 
 This is a textual writedown of the information of following video: [Deployment Video](https://github.com/amosproj/amos2023ss03-qachat/blob/094cc371c1d2c48734669185967849df61288fb2/Deliverables/sprint-05/build-process-video.mp4) and some additional information.
-# Before Deployment:
-Before you can use the data scraping from PDF files, you need to install TODO: Felix please explain Tesseract and the PATH that needs to be added
-# Deployment
+# Local Deployment
 ## 1. Clone the Github Repo:
 
 ```` bash
