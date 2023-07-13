@@ -6,7 +6,6 @@
   <summary><h2>Setup/Build Documentation</h2></summary>
 
   - [Deployment Video](https://github.com/amosproj/amos2023ss03-qachat/raw/094cc371c1d2c48734669185967849df61288fb2/Deliverables/sprint-05/build-process-video.mp4)
-  - [Supabase Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Supabase-Setup)
   - [Slack Bot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Setup)
   - [QABot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/QABot-Setup-Guide)
   - [Google Cloud ChatBot Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-Platform-Setup)
