@@ -1,3 +1,6 @@
+Author: Felix Nützel <br>
+Date: 13.07.2023
+
 # Google Cloud Database Setup
 ## Create the Bucket
 If the no database bucket exists, you first need to create a new one in Google Cloud by navigating to your
@@ -10,3 +13,12 @@ In order to use the bucket, you also need a credentials_file.json for your servi
 Additionally, you need to set the corresponding service account as admin for the bucket, so your application is able to access the data within the bucket.
 
 ![Access_Bucket](https://github.com/amosproj/amos2023ss03-qachat/assets/84241137/df069927-cd27-4293-aec3-a2eaea7150e6)
+
+# Uploading to and Downloading from the DB
+
+For enabling the downloading and uploading feature from Weaviate, you first need to set the environment variables <br>
+ENABLE_MODULES=backup-gcs (enables google cloud backups) <br>
+BACKUP_GCS_BUCKET=bucket_name (by default qabot_db_data) <br>
+GOOGLE_APPLICATION_CREDENTIALS=path/to/your/credentials_file.json  <br>
+
+Afterwards you can simply use the upload and download functions provided in QAChat > Common > bucket_managing.py
