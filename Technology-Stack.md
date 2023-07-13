@@ -1,4 +1,4 @@
-**Author:** Jesse Palarus, Amela Pucic, Hafidz Arifin  
+**Author:** Jesse Palarus, Amela Pucic, Hafidz Arifin, Felix Nützel 
 **Date:** May 2023
 
 ## Programming languages and framework
@@ -12,22 +12,27 @@
     * [Python 3.8](https://www.python.org/downloads/release/python-380/)
 
 ###  Database management systems
-* [Supabase](https://supabase.com/)
+* [Weaviate](https://weaviate.io/)
 
 ###  Third-party libraries and components
 * Slack:
     * [Slack API](https://api.slack.com/)
 
-* QA API Bot:
-    * [Open AI API](https://pypi.org/project/openai/) [LLaMA](https://pypi.org/project/llama-cpp-python/)
-    * [Supabase API](https://pypi.org/project/supabase/)
+* QA Bot:
     * [LangChain](https://pypi.org/project/langchain/)
+    * [WizardLM](https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GGML)
+    * [DeepL API](https://www.deepl.com/en/docs-api/)
+    * [Instructor](https://huggingface.co/hkunlp/instructor-xl)
+
 
 * DataProcessing
-    * [Open AI API](https://pypi.org/project/openai/)
-    * [Supabase API](https://pypi.org/project/supabase/)
     * [LangChain](https://pypi.org/project/langchain/)
-    * Webscrapper/loader:
+    * [DeepL API](https://www.deepl.com/en/docs-api/)
+    * [Spacy](https://spacy.io/)
+    * [pdfminer.six](https://pypi.org/project/pdfminer.six/)
+    * [pytesseract](https://pypi.org/project/pytesseract/)
+    * [Instructor](https://huggingface.co/hkunlp/instructor-xl)
+    * Web-scraper/loader:
         * [Atlassian-python-api](https://pypi.org/project/atlassian-python-api/)
         * [Selenium](https://pypi.org/project/selenium/)
 
@@ -42,14 +47,9 @@
 * IDE
     * [PyCharm](https://www.jetbrains.com/de-de/pycharm/)
 
-* CI/CD (if needed):
+* CI/CD:
     * [GitHub Action](https://github.com/features/actions )
 
 ### Infrastructure components
 * [Google Cloud](https://cloud.google.com/?hl=de)
-* [Supabase](https://supabase.com/)
-* [Open AI](https://openai.com/)
-
-### Comments
-* We need the information from Sebastian how we get the data.
-* We need weights for Llama (tbd Llama, Alpaca, [oasst-sft-6-llama-30b-xor](https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b-xor/blob/main/README.md))
+* [Weaviate](https://weaviate.io/)
