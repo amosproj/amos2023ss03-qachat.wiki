@@ -76,16 +76,11 @@ The exception is the Tessdata "token", which is simply the path to your tessdata
 
 For starting the implemented test first switch to the 'Testing' folder. Now you can run:
 
-**Windows:**
 ```` bash
-pytest -s .\qa_agent_unit_test.py
-```` 
-**Unix:**
-```` bash
-pytest -s ./qa_agent_unit_test.py
+pytest
 ```` 
 
-## 6. (Optional) - Loading Data into the Supabase Database
+## 6. (Optional) - Loading Data into the Weaviate Database
 This will be automated in the end and after the initial setup, won't be necessary. For completeness of this guide, this still should be mentioned.
 First make sure you installed poppler. This is needed, if pdf files need to be analyzed as pictures. Therefore on a Mac with homebrew one can run:
 ```` bash
