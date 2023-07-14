@@ -33,6 +33,7 @@
 
   - [Slack Bot Hosting](https://github.com/amosproj/amos2023ss03-qachat/wiki/Slack-Bot-Deployment)
   - [LLM Server Hosting](https://github.com/amosproj/amos2023ss03-qachat/wiki/LLM-Server-Hosting)
+  - [Communication Protocols](https://github.com/amosproj/amos2023ss03-qachat/wiki/Communication-Protocols)
    </details>
 
   <details open>
@@ -60,7 +61,6 @@
   - [Code Components Diagram](https://github.com/amosproj/amos2023ss03-qachat/wiki/Code-Components-Diagram)
   - [Technology Stack](https://github.com/amosproj/amos2023ss03-qachat/wiki/Technology-Stack)
   - [Textual Explanations](https://github.com/amosproj/amos2023ss03-qachat/wiki/Textual-Explanations)
-  - [Communication Protocols](https://github.com/amosproj/amos2023ss03-qachat/wiki/Communication-Protocols)
   - [Update Confluence's Content](https://github.com/amosproj/amos2023ss03-qachat/wiki/Update-Confluence's-Content-in-DB)
   - [Visualize DB](https://github.com/amosproj/amos2023ss03-qachat/wiki/DB-Visualization)
 
