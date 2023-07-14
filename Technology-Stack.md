@@ -1,5 +1,5 @@
 **Author:** Jesse Palarus, Amela Pucic, Hafidz Arifin, Felix Nützel, Emanuel Erben
-**Date:** May 2023
+**Date:** July 2023
 
 ## Programming languages and framework
 * Slack Bot:
