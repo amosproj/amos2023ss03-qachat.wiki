@@ -67,7 +67,7 @@ python -m spacy download de_core_news_sm
 
 ## 4. Add the tokens to the project
 
-For the project you need a variety of tokens, to get the project running. These are 3 Slack, 2 Supabase, 1 DeepL, 1 Tessdata and 3 Confluence Tokens. Add them by creating a file called 'tokens.env' in the 'QAChat' Folder. The tokens you either need to get from the services themselves, as described in the associated Wiki Pages, or get them from the [secure channel](https://cp.sync.com/files/3557120321).<br>
+For the project you need a variety of tokens, to get the project running. These are 3 Slack, 1 DeepL, 1 Tessdata and 3 Confluence Tokens, 2 Google Cloud (when you want to host the server on google cloud). Add them by creating a file called 'tokens.env' in the 'QAChat' Folder. The tokens you either need to get from the services themselves, as described in the associated Wiki Pages, or get them from the [secure channel](https://cp.sync.com/files/3557120321).<br>
 The exception is the Tessdata "token", which is simply the path to your tessdata directory. The directory can be found within the virtual environment you created for this project.
 
 ## 5. (Optional) - Testing
