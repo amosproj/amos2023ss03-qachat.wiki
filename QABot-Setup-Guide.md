@@ -2,11 +2,13 @@ Author: Hafidz Arifin
 Author: Jesse Palarus  
 Date: 17.05.23
 
-This is a simple guide to setting up and running the QABot. The QABot is a Python application that uses the instructor-xl for embedding from HuggingFace and the wizard-mega LLM model to answer user questions based on the context retrieved from a Supabase database.
+This is a simple guide to setting up and running the QABot. The QABot is a Python application that uses the instructor-xl for embedding from HuggingFace and the wizard-lm LLM model to answer user questions based on the context retrieved from a Supabase database.
 
 # Prerequisites
 
 * Required python packages (in QAChat\QA_bot\tokens.env)
+* A google cloud service file
+* A cloud bucket called qabot_db_data
 
 # Configuration
 
@@ -14,14 +16,11 @@ This is a simple guide to setting up and running the QABot. The QABot is a Pytho
 2. Paste the following in the newly created file (you can also find it in our secure channel sync.com):
     ````
     DEEPL_TOKEN=<your-deepl-token>
-    HF_DATASETS_DOWNLOADED_DATASETS_PATH=/srv/work/python/hugging_face/
-    CONFLUENCE_ADDRESS=<confluence-link>
-    CONFLUENCE_USERNAME=<email-adress-for-confluence>
-    CONFLUENCE_TOKEN=<api-token>
+    HF_DATASETS_DOWNLOADED_DATASETS_PATH=<path-where-the-model-should-be-saved>
+    GOOGLE_APPLICATION_CREDENTIALS=<path-to-credentials_file.json>
+    BACKUP_GCS_BUCKET=qabot_db_data
+    ENABLE_MODULES=backup-gcs
     ````
-3. Replace `<your-deepl-token>` with actual DeepL token that was sent to you via Email from our client.
-4. Replace `<confluence-link>` and `<email-adress-for-confluence>` with the confluence link and gmail-adress that was sent to you by our client.
-5. Replace `<api-token>` with your API Token that you can generate here https://id.atlassian.com/manage-profile/security/api-tokens. Please make sure you are logged in with the correct account. If the link doesn't work: In Confluence, select your profile picture at the top right of the screen, then choose  Settings > Security > create Personal Access Tokens.
 
 # First Run
 
@@ -33,7 +32,14 @@ is a one-time operation, and for subsequent runs, the QABot will use the previou
 To run the QABot test, navigate to the directory QA_Bot and run the following command:
 
 ```` bash
-python test_qa_bot.py
+python qa_bot.py
+````
+
+# Running the QABot server
+This will run the server and open it on port 80
+
+```` bash
+python setup_server.py
 ````
 
 # Performance
