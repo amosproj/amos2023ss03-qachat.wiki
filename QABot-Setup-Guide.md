@@ -39,20 +39,9 @@ python test_qa_bot.py
 
 # Performance
 
-Currently, for testing purposes, the LLM runs on the CPU and might therefore be slower in answering questions. However,
-it can be easily configured to run on GPUs for better performance.
-
-To do so set the please firstly install the Nvidia CUDA Toolkit (requires a Nvidia GPU).
+To run the LLM on  the GPU please firstly install the Nvidia CUDA Toolkit (requires a Nvidia GPU).
 Then you can install the required packages for GPU support by running the following command:
 
 ```` bash
 CMAKE_ARGS="-DLLAMA_CUBLAS=on" FORCE_CMAKE=1 pip install llama-cpp-python
 ````
-
-To create now a bot using GPU support, you can pass the `use_gpu` parameter to the constructor:
-
-```` python
-bot = QABot(use_gpu=True)
-````
-
-This can be done e.g. in line 4 of the `test_qa_bot.py` file.
