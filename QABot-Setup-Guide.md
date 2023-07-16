@@ -7,8 +7,8 @@ This is a simple guide to setting up and running the QABot. The QABot is a Pytho
 # Prerequisites
 
 * Required python packages (in QAChat\QA_bot\tokens.env)
-* A google cloud service file
-* A cloud bucket called qabot_db_data
+* A google cloud service file (Please look at [Google Cloud Database Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-DB-Setup))
+* A cloud bucket called qabot_db_data (Please look at [Google Cloud Database Setup](https://github.com/amosproj/amos2023ss03-qachat/wiki/Google-Cloud-DB-Setup))
 
 # Configuration
 
