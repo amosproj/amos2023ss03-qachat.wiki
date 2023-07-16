@@ -118,3 +118,20 @@ python ./qa_agent.py
 
 As soon as you see the message: 'Bolt app is running!' in your terminal, the Slack Bot will react to any message it gets sent on Slack in its message tab.
 On how to use the Slack Bot on Slack, take a look at the [User Documentation](https://github.com/amosproj/amos2023ss03-qachat/wiki/User-Documentation)
+## 7. Run the QA Bot
+
+To run the qa bot run:
+**Windows:**
+```` bash
+python.exe .\setup_server.py
+````
+**Unix:**
+```` bash
+python ./setup_server.py
+````
+in the QAChat/QA_Bot folder.
+
+When you want to use GPU acceleration please make sure CUDA is installed and run:
+```` bash
+CMAKE_ARGS="-DLLAMA_CUBLAS=on"  pip install llama-cpp-python --force-reinstall --upgrade --no-cache-dir
+````
