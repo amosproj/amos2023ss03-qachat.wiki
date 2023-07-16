@@ -6,8 +6,7 @@ This is a simple guide to setting up and running the QABot. The QABot is a Pytho
 
 # Prerequisites
 
-* Access to supabase project
-* Required python packages (in QAChat\environment.yml)
+* Required python packages (in QAChat\QA_bot\tokens.env)
 
 # Configuration
 
