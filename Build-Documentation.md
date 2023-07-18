@@ -1,5 +1,7 @@
 **Date: 30.05.2023**
 
+## _Note: Windows is currently no longer supported since the new vector database weaviate is used (18.07.23)_
+
 This is a textual writedown of the information of following video: [Deployment Video](https://github.com/amosproj/amos2023ss03-qachat/blob/094cc371c1d2c48734669185967849df61288fb2/Deliverables/sprint-05/build-process-video.mp4) and some additional information.
 # Local Deployment
 ## 1. Clone the Github Repo:
